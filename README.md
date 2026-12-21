@@ -5,11 +5,11 @@
 </div>
 
 <p align="center">
-  <a href="https://t.me/mirzhanm"><img src="https://img.shields.io/badge/Telegram-@mirzhanm-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://www.linkedin.com/in/mirzhan-myssyrgaliyev/"><img src="https://img.shields.io/badge/LinkedIn-Mirzhan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://orcid.org/0009-0000-3821-8273"><img src="https://img.shields.io/badge/ORCID-0009--0000--3821--8273-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
-  <a href="https://macintsh.tech"><img src="https://img.shields.io/badge/Portfolio-macintsh.tech-111111?style=flat-square" alt="Portfolio" /></a>
-  <a href="https://ayeka.app/"><img src="https://img.shields.io/badge/Ayeka-ayeka.app-000000?style=flat-square" alt="Ayeka" /></a>
+  <a href="https://www.linkedin.com/in/mirzhan-myssyrgaliyev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://t.me/mirzhanm"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://orcid.org/0009-0000-3821-8273"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://macintsh.tech"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://ayeka.app/"><img src="https://img.shields.io/badge/Ayeka-000000?style=for-the-badge" alt="Ayeka" /></a>
 </p>
 
 ---
